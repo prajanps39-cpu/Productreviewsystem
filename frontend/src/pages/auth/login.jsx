@@ -28,6 +28,7 @@ function Login(){
 
 
 
+
   const loginSubmit = async (event) => {
         event.preventDefault();
         try{
@@ -42,28 +43,31 @@ function Login(){
     };
 
 return(
-    <div >
-        <h1>ProductReviews</h1>
-        <p>honest review for the products...</p>
+    <div className="min-h-screen flex items-center justify-center bg-[#E8EFF7] p-4">
+     <div  className="w-full max-w-md bg-white p-8 rounded-xl shadow-lg">
+        <h1 className="text-2xl font-bold text-center text-gray-800 mb-2">ProductReviews</h1>
+        <p className="text-center text-gray-500 text-sm mb-6">honest review for the products...</p>
         <br></br>
 
         <form onSubmit={loginSubmit}>
-            <label>UserName:</label>
-            <input type ="text" required id ="username"placeholder="Enter your usnername." name="username" onChange={handleChange}/>
+            <label className="block text-gray-700 font-medium mb-2">UserName:</label>
+            <input type ="text" required id ="username"placeholder="Enter your usnername." name="username" onChange={handleChange} className="w-11/12 border rounded-full p-2"/>
              <br></br>
               <br></br>
              <label>Email:</label>
-            <input type ="email" required id = "email" placeholder="Enter your email id." name="email" onChange={handleChange}/>
+            <input type ="email" required id = "email" placeholder="Enter your email id." name="email" onChange={handleChange} className="w-11/12 border rounded-full p-2"/>
             <br></br>
              <br></br>
             <label>Passcode:</label>
-            <input type ="password" required id = "password" placeholder="Enter your Password." name="password" onChange={handleChange}/>
+            <input type ="password" required id = "password" placeholder="Enter your Password." name="password" onChange={handleChange} className="w-11/12 border rounded-full p-2"/>
                <br></br>
                 <br></br>
-            <button type = "submit">Login</button>
+            <button type = "submit"  className="w-full bg-indigo-600 hover:bg-indigo-700 text-white p-2 rounded-lg">Login</button>
         </form>
+        </div>
     </div>
 
 );
 }
-export default Login;
+
+export default Login
