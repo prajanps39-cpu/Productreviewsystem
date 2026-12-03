@@ -14,10 +14,14 @@ const connectDB = require("./config/db")
 const dotenv = require("dotenv")
 dotenv.config()
 connectDB()
-
+const authRoutes =  require("./routes/authRoutes")
 const userRoutes=require("./routes/userRoutes")
 app.use("/api/users",userRoutes)
+app.use("/api/auth",authRoutes)
+app.get("/api/get",(req,res)=>{
+    res.send("Backend API is working successfuly!")
+})
 
 app.listen(5001,()=>{
-    console.log("this is running at port 5001")
+    console.log("this sserver is running at port 5001")
 })

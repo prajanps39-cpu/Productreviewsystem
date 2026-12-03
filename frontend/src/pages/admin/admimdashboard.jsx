@@ -1,4 +1,4 @@
-function admindashboard(){
+function Admindashboard(){
     return(
         <div>
             <h1>
@@ -7,3 +7,4 @@ function admindashboard(){
         </div>
     )
 }
+export default Admindashboard

@@ -23,5 +23,9 @@ const userSchema = new mongoose.Schema({
         minlength:[8,"minimum of 8 characte is required"]
 
     },
+    role:{
+        type:String,
+        default:"user"
+    }
 })
 module.exports = mongoose.model("User",userSchema)
